@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import founderPhoto from "./assets/dan.jpg"
+
 function App() {
 
   const [activeSection, setActiveSection] = useState("hero")
@@ -39,7 +40,7 @@ function App() {
       <aside className="fixed left-0 top-0 h-screen w-[220px] border-r border-white/5 px-8 py-10 bg-black/60 backdrop-blur-xl z-50">
 
         <h1 className="text-xl font-medium tracking-tight text-white/90 mb-16">
-          hermtash.ai
+          danro.ai
         </h1>
 
         <nav className="flex flex-col gap-6">
@@ -132,7 +133,7 @@ function App() {
                 </div>
 
                 <p className="text-xs uppercase tracking-[0.2em] text-zinc-500">
-                  Hermtash AI Assistant
+                  Danro AI Assistant
                 </p>
 
               </div>
@@ -156,7 +157,7 @@ function App() {
               <div className="mt-6 flex items-center justify-between bg-black/30 border border-white/5 rounded-full px-5 py-3">
 
                 <p className="text-zinc-500 text-sm">
-                  Ask Hermtash AI...
+                  Ask Danro AI...
                 </p>
 
                 <div className="w-8 h-8 rounded-full bg-white text-black flex items-center justify-center text-sm">
@@ -182,7 +183,7 @@ function App() {
             <div>
 
               <p className="text-sm uppercase tracking-[0.2em] text-green-300/50 mb-6">
-                About Hermtash AI
+                About Danro AI
               </p>
 
               <h2 className="text-5xl md:text-6xl leading-tight tracking-tight mb-10 text-green-200/40">
@@ -192,7 +193,7 @@ function App() {
               <div className="space-y-6 text-zinc-400 text-lg leading-relaxed max-w-xl">
 
                 <p>
-                  Hi, I’m Dan — founder of hermtash.ai.
+                  Hi, I’m Dan — founder of danro.ai.
                 </p>
 
                 <p>
@@ -210,10 +211,10 @@ function App() {
             <div className="flex justify-center">
 
               <img
-  src={founderPhoto}
-  alt="Founder"
-  className="w-[320px] h-[420px] object-cover rounded-[36px] border border-white/10 shadow-[0_0_80px_rgba(34,197,94,0.08)]"
-/>
+                src={founderPhoto}
+                alt="Founder"
+                className="w-[320px] h-[420px] object-cover rounded-[36px] border border-white/10 shadow-[0_0_80px_rgba(34,197,94,0.08)]"
+              />
 
             </div>
 
